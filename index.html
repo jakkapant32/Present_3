@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TNA · บริษัทไบรท์เทคดิจิทัล | วิเคราะห์ความจำเป็นในการฝึกอบรม</title>
+  <meta name="description" content="วิเคราะห์ความจำเป็นในการฝึกอบรม กรณีศึกษาบริษัทไบรท์เทคดิจิทัล ย้ายระบบจัดเก็บข้อมูลสู่คลาวด์ภายใน 3 เดือน">
+  <meta name="theme-color" content="#0e332d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e332d'/%3E%3Cpath d='M8 18.5c0-2.6 2-4.4 4.6-4.6A5.2 5.2 0 0 1 18 10a5.4 5.4 0 0 1 5.2 4 3.6 3.6 0 0 1 .2 7.1H9.2A3.7 3.7 0 0 1 8 18.5z' fill='%23d6f25c'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <div class="float-actions">
+    <button type="button" id="full-toggle" class="float-btn" aria-pressed="false">เต็มจอ</button>
+    <button type="button" id="chrome-toggle" class="float-btn" aria-pressed="false" aria-controls="site-header site-footer">พับแถบ</button>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#top" data-go="top">
+      <span class="mark" aria-hidden="true"></span>
+      <span>TNA · ไบรท์เทคดิจิทัล</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">เมนู</button>
+    <nav id="site-nav" class="nav-links" aria-label="หน้าของรายงาน">
+      <a href="#situation" data-go="situation">สถานการณ์</a>
+      <a href="#evidence" data-go="evidence">ข้อมูลเพิ่ม</a>
+      <a href="#levels" data-go="levels">3 ระดับ</a>
+      <a href="#gaps" data-go="gaps">ช่องว่าง</a>
+      <a href="#causes" data-go="causes">สาเหตุ</a>
+      <a href="#priority" data-go="priority">ลำดับ</a>
+      <a href="#proposal" data-go="proposal">ข้อเสนอ</a>
+      <a href="#evaluation" data-go="evaluation">ประเมินผล</a>
+      <a href="#summary" data-go="summary">สรุป</a>
+    </nav>
+  </header>
+
+  <main class="stage">
+    <section class="page page-dark page-cover is-active" id="top" data-label="ปก">
+      <div class="orb orb-a" aria-hidden="true"></div>
+      <div class="orb orb-b" aria-hidden="true"></div>
+      <div class="cover-grid">
+        <div>
+          <p class="kicker light">Training Needs Analysis · รายวิชาการพัฒนาบุคลากรและการฝึกอบรมด้านเทคโนโลยี</p>
+          <h1>วิเคราะห์ความจำเป็น<br>ในการฝึกอบรม</h1>
+          <p class="lede">กรณีศึกษา บริษัทไบรท์เทคดิจิทัล ย้ายระบบจัดเก็บข้อมูลสู่คลาวด์ภายใน 3 เดือน พนักงานต้องใช้ระบบใหม่ได้อย่างปลอดภัย และองค์กรต้องมีระบบสนับสนุนพร้อมก่อนวันย้าย</p>
+          <dl class="hero-meta">
+            <div><dt>กลุ่ม</dt><dd>รัฐบาล</dd></div>
+            <div><dt>กรอบเวลา</dt><dd>3 เดือน</dd></div>
+            <div><dt>กลุ่มหลัก</dt><dd>ปฏิบัติการ 60 คน</dd></div>
+          </dl>
+          <a class="start" href="#situation" data-go="situation">เริ่มที่หน้าสถานการณ์</a>
+        </div>
+        <div class="ring-card">
+          <div class="ring" style="--goal-p: 58" aria-hidden="true">
+            <span class="ring-goal"></span>
+            <span class="ring-hole"></span>
+            <p><strong class="num" data-count="58">0</strong><small>%</small></p>
+          </div>
+          <p class="ring-caption">คะแนนทดสอบเฉลี่ย จากเกณฑ์ผ่าน 80% · ต่ำกว่าเกณฑ์ 22 จุด</p>
+          <ul class="hero-points">
+            <li><span class="num">18</span> คนส่งไฟล์ผิดโฟลเดอร์</li>
+            <li><span class="num">4</span> ครั้งที่เปิดเผยลิงก์</li>
+            <li><span class="num">5</span> วันสำหรับคำขอสิทธิ์ เป้า 2 วัน</li>
+          </ul>
+        </div>
+      </div>
+      <ul class="team-row" aria-label="สมาชิกกลุ่ม">
+        <li>พุทธชาติ เกษแก้ว</li>
+        <li>เสาวรส ศรีแก้ว</li>
+        <li>ปาลิตา พิมพ์จำปา</li>
+        <li>จักรพันธ์ ชินโสภา</li>
+        <li>พลพล กำมะถัน</li>
+        <li>สุธิมา สีอ่อน</li>
+        <li>กิตติพร อดทน</li>
+        <li>ชุติกานต์ หาญกุดเลาะ</li>
+      </ul>
+    </section>
+
+    <section class="page" id="situation" data-label="สถานการณ์">
+      <div class="page-intro">
+        <p class="kicker">ส่วนที่ 1 · สถานการณ์</p>
+        <h2>ตัวเลขที่บ่งชี้ช่องว่างด้านสมรรถนะ</h2>
+        <p>คลิกการ์ดเพื่อสลับภาพ ตัวเลขทั้งสี่ชุดอยู่บนการ์ดตลอด</p>
+      </div>
+      <div class="stat-switch" role="tablist" aria-label="เลือกตัวเลขสถานการณ์">
+        <button type="button" class="stat-btn is-on" role="tab" aria-selected="true" data-stat="score">
+          <span class="card-label">ความรู้</span>
+          <strong class="num" data-count="58">0</strong><small>%</small>
+          <em>เกณฑ์ 80%</em>
+        </button>
+        <button type="button" class="stat-btn" role="tab" aria-selected="false" data-stat="files">
+          <span class="card-label">โฟลเดอร์ผิด</span>
+          <strong class="num" data-count="18">0</strong><small>คน</small>
+          <em>ในเดือนที่ผ่านมา</em>
+        </button>
+        <button type="button" class="stat-btn" role="tab" aria-selected="false" data-stat="links">
+          <span class="card-label">ลิงก์รั่วออก</span>
+          <strong class="num" data-count="4">0</strong><small>ครั้ง</small>
+          <em>ยังไม่พบข้อมูลรั่ว</em>
+        </button>
+        <button type="button" class="stat-btn" role="tab" aria-selected="false" data-stat="days">
+          <span class="card-label">คำขอสิทธิ์</span>
+          <strong class="num" data-count="5">0</strong><small>วัน</small>
+          <em>เป้า 2 วัน</em>
+        </button>
+      </div>
+      <div class="story">
+        <div class="stage-panel is-on" data-panel="score">
+          <h3>คะแนนทดสอบเฉลี่ย 58%</h3>
+          <p>พนักงานปฏิบัติการ 60 คน เกณฑ์ผ่าน 80% ช่องว่างตอนนี้อยู่ที่ 22 จุด</p>
+          <div class="meter" style="--value: 58; --goal: 80" role="img" aria-label="คะแนนเฉลี่ย 58 จากเกณฑ์ 80">
+            <div class="meter-track"><div class="meter-fill"></div><div class="meter-goal"></div></div>
+            <div class="meter-scale"><span>0</span><span>เกณฑ์ 80</span><span>100</span></div>
+          </div>
+        </div>
+        <div class="stage-panel" data-panel="files" hidden>
+          <h3>18 คนส่งไฟล์ผิดโฟลเดอร์</h3>
+          <p>จากพนักงานปฏิบัติการ 60 คน ภายในเดือนที่ผ่านมา จุดสีดินเผาคือคนที่ส่งผิด</p>
+          <div class="pips" data-people data-total="60" data-bad="18" role="img" aria-label="จุด 60 จุด เป็นผู้ส่งไฟล์ผิด 18 จุด"></div>
+        </div>
+        <div class="stage-panel" data-panel="links" hidden>
+          <h3>เปิดเผยลิงก์ให้บุคคลภายนอก 4 ครั้ง</h3>
+          <p>ยังไม่พบข้อมูลรั่วไหล แต่เป็นความเสี่ยงด้านความปลอดภัยที่เริ่มเกิดแล้ว</p>
+          <ol class="incident-row" aria-label="สี่เหตุการณ์">
+            <li>ครั้งที่ 1</li><li>ครั้งที่ 2</li><li>ครั้งที่ 3</li><li>ครั้งที่ 4</li>
+          </ol>
+        </div>
+        <div class="stage-panel" data-panel="days" hidden>
+          <h3>ทีมไอทีใช้เวลาเฉลี่ย 5 วัน จากเป้า 2 วัน</h3>
+          <div class="day-bars" aria-label="เทียบเป้าหมาย 2 วันกับผลจริง 5 วัน">
+            <div class="day-row"><span>เป้าหมาย</span><div class="day-track"><i style="--bar: 33%"></i></div><strong class="num">2 วัน</strong></div>
+            <div class="day-row"><span>ผลจริง</span><div class="day-track"><i class="slow" style="--bar: 83%"></i></div><strong class="num">5 วัน</strong></div>
+          </div>
+          <p class="fine">ช้ากว่าเป้า 3 วัน และรายงานจัดเรื่องนี้ไว้ที่กระบวนการทำงาน</p>
+        </div>
+      </div>
+      <div class="callout">
+        <p class="card-label">ปัญหาเชิงระบบที่มากับตัวเลข</p>
+        <ul>
+          <li>คู่มือหาได้ยาก</li>
+          <li>บางหน่วยงานไม่มีสิทธิ์เข้าระบบทดลอง</li>
+          <li>หัวหน้างานไม่มีรูปแบบรายงานมาตรฐาน</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="page" id="evidence" data-label="ข้อมูลเพิ่ม">
+      <div class="page-intro">
+        <p class="kicker">ส่วนที่ 1 · ข้อมูลเพิ่มเติม</p>
+        <h2>ข้อมูลที่ยังขาด และวิธีเก็บเพิ่ม</h2>
+        <p>ยังสรุปไม่ได้ว่าควรอบรม เพราะไม่ทราบสาเหตุของคะแนน 58% การส่งไฟล์ผิด 18 คน และการเปิดเผยลิงก์ 4 ครั้ง อีกทั้งยังไม่มีข้อมูลสมรรถนะของทีมไอทีและหัวหน้างาน คลิกการ์ดเพื่อยกขั้นตอนนั้นขึ้น</p>
+      </div>
+      <ol class="method-list">
+        <li role="button" tabindex="0" aria-pressed="false">
+          <div class="method-no num">01</div>
+          <h3>วิเคราะห์เอกสาร และข้อมูลระบบ</h3>
+          <p>ดูร่องรอยที่มีอยู่แล้ว ก่อนออกไปสัมภาษณ์</p>
+          <p><b>แหล่งข้อมูล</b> ผลทดสอบรายข้อ 60 คน รายงานเหตุการณ์ 4 ครั้ง และประวัติคำขอสิทธิ์</p>
+          <p><b>สิ่งที่ต้องตรวจ</b> หัวข้อที่ตอบผิดมาก ขั้นตอนที่ทำให้ล่าช้า และสาเหตุของการเปิดเผยลิงก์</p>
+        </li>
+        <li role="button" tabindex="0" aria-pressed="false">
+          <div class="method-no num">02</div>
+          <h3>สังเกต และทดสอบปฏิบัติ</h3>
+          <p>แยกความไม่รู้ ออกจากความสับสนของระบบ</p>
+          <p><b>แหล่งข้อมูล</b> พนักงาน 18 คนที่ส่งไฟล์ผิด และตัวอย่างงานในระบบทดลอง</p>
+          <p><b>สิ่งที่ต้องตรวจ</b> ทำผิดเพราะไม่รู้ขั้นตอน หรือเพราะระบบและโฟลเดอร์สับสน</p>
+        </li>
+        <li role="button" tabindex="0" aria-pressed="false">
+          <div class="method-no num">03</div>
+          <h3>สัมภาษณ์และโฟกัสกรุ๊ป</h3>
+          <p>เติมข้อมูลของคนที่แบบทดสอบยังไม่ครอบคลุม</p>
+          <p><b>แหล่งข้อมูล</b> หัวหน้างาน 8 คน ทีมไอที 12 คน และผู้เกี่ยวข้องกับเหตุการณ์</p>
+          <p><b>สิ่งที่ต้องตรวจ</b> อุปสรรคจริง ความต้องการ และสมรรถนะที่ยังขาด</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="page" id="levels" data-label="3 ระดับ">
+      <div class="page-intro">
+        <p class="kicker">ส่วนที่ 2 · วิเคราะห์ 3 ระดับ</p>
+        <h2>ความจำเป็นระดับองค์กร งาน และบุคคล</h2>
+        <p>คลิกการ์ดเพื่อขยายระดับนั้น การย้ายระบบเป็นเป้าหมายองค์กร แต่งานและคนแต่ละกลุ่มมีช่องว่างไม่เท่ากัน</p>
+      </div>
+      <div class="level-grid">
+        <button class="level" type="button" aria-pressed="false">
+          <span class="card-label">ระดับองค์กร</span>
+          <span class="level-title">ทำไมต้องพัฒนาบุคลากร</span>
+          <ul>
+            <li>ย้ายระบบสู่คลาวด์ให้เสร็จภายใน 3 เดือน</li>
+            <li>พนักงานต้องใช้ระบบใหม่ได้อย่างปลอดภัย</li>
+            <li>ต้องมีระบบสนับสนุน เช่น สิทธิ์ คู่มือ และระบบทดลอง</li>
+          </ul>
+        </button>
+        <button class="level" type="button" aria-pressed="false">
+          <span class="card-label">ระดับงาน</span>
+          <span class="level-title">งานใดต้องได้ตามมาตรฐาน</span>
+          <ul>
+            <li>จัดเก็บและส่งไฟล์ไปยังโฟลเดอร์ที่กำหนด</li>
+            <li>แชร์ไฟล์และลิงก์อย่างปลอดภัย</li>
+            <li>ไอทีจัดการคำขอสิทธิ์ภายใน 2 วัน</li>
+            <li>หัวหน้างานตรวจรายงานตามรูปแบบมาตรฐาน</li>
+          </ul>
+        </button>
+        <button class="level" type="button" aria-pressed="false">
+          <span class="card-label">ระดับบุคคล</span>
+          <span class="level-title">ใครมีช่องว่าง และเป็นอย่างไร</span>
+          <ul>
+            <li>พนักงานปฏิบัติการ 60 คน ความรู้ 58% จากเกณฑ์ 80%</li>
+            <li>18 คนส่งไฟล์ผิดโฟลเดอร์</li>
+            <li>ผู้เกี่ยวข้องกับเหตุเปิดเผยลิงก์ 4 ครั้ง</li>
+            <li>ทีมไอที 12 คน และหัวหน้างาน 8 คน ยังไม่มีข้อมูลสมรรถนะ</li>
+          </ul>
+        </button>
+      </div>
+    </section>
+
+    <section class="page" id="gaps" data-label="ช่องว่าง">
+      <div class="page-intro">
+        <p class="kicker">ส่วนที่ 3 · ช่องว่างสมรรถนะ</p>
+        <h2>สมรรถนะที่คาดหวัง เทียบกับผลปัจจุบัน</h2>
+        <p>คลิกแถวเพื่อไฮไลต์ช่องว่างของงานนั้น</p>
+      </div>
+      <div class="matrix" role="table" aria-label="ตารางช่องว่างสมรรถนะ">
+        <div class="matrix-row matrix-head" role="row">
+          <span role="columnheader">งานสำคัญ</span>
+          <span role="columnheader">สมรรถนะที่คาดหวัง</span>
+          <span role="columnheader">ผลปัจจุบัน</span>
+          <span role="columnheader">ช่องว่างที่พบ</span>
+        </div>
+        <div class="matrix-row" role="button" tabindex="0" aria-pressed="false">
+          <span role="cell" data-label="งานสำคัญ"><strong>ใช้งานระบบคลาวด์ตามขั้นตอน</strong></span>
+          <span role="cell" data-label="สมรรถนะที่คาดหวัง">ผ่านแบบทดสอบ ความรู้ ≥ 80%</span>
+          <span role="cell" data-label="ผลปัจจุบัน">เฉลี่ย 58% จากพนักงาน 60 คน</span>
+          <span role="cell" data-label="ช่องว่างที่พบ"><em>ต่ำกว่าเกณฑ์ 22 จุด</em></span>
+        </div>
+        <div class="matrix-row" role="button" tabindex="0" aria-pressed="false">
+          <span role="cell" data-label="งานสำคัญ"><strong>ส่งไฟล์ไปโฟลเดอร์ที่กำหนด</strong></span>
+          <span role="cell" data-label="สมรรถนะที่คาดหวัง">ส่งถูกโฟลเดอร์ทุกครั้ง</span>
+          <span role="cell" data-label="ผลปัจจุบัน">18 คนส่งผิดในเดือนที่ผ่านมา</span>
+          <span role="cell" data-label="ช่องว่างที่พบ"><em>ยังทำไม่ได้ตามมาตรฐาน</em></span>
+        </div>
+        <div class="matrix-row" role="button" tabindex="0" aria-pressed="false">
+          <span role="cell" data-label="งานสำคัญ"><strong>แชร์ลิงก์ไฟล์อย่างปลอดภัย</strong></span>
+          <span role="cell" data-label="สมรรถนะที่คาดหวัง">ไม่เปิดเผยลิงก์ให้บุคคลภายนอก</span>
+          <span role="cell" data-label="ผลปัจจุบัน">เปิดเผย 4 ครั้ง ยังไม่พบข้อมูลรั่วไหล</span>
+          <span role="cell" data-label="ช่องว่างที่พบ"><em>ความเสี่ยงด้านความปลอดภัย</em></span>
+        </div>
+        <div class="matrix-row" role="button" tabindex="0" aria-pressed="false">
+          <span role="cell" data-label="งานสำคัญ"><strong>ไอทีแก้ไขคำขอสิทธิ์</strong></span>
+          <span role="cell" data-label="สมรรถนะที่คาดหวัง">เสร็จภายใน 2 วัน</span>
+          <span role="cell" data-label="ผลปัจจุบัน">เฉลี่ย 5 วัน</span>
+          <span role="cell" data-label="ช่องว่างที่พบ"><em>ช้ากว่าเป้า 3 วัน เป็นเรื่องกระบวนการ</em></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="causes" data-label="สาเหตุ">
+      <div class="page-intro">
+        <p class="kicker">ส่วนที่ 4 · สาเหตุ</p>
+        <h2>แยกปัญหาที่อบรมแก้ได้ ออกจากวิธีอื่น</h2>
+        <p>ช่องว่างบางข้อมาจากความรู้และโอกาสฝึก บางข้อมาจากขั้นตอน สิทธิ์ และเอกสาร</p>
+      </div>
+      <div class="switch" role="tablist" aria-label="กรองสาเหตุ">
+        <button type="button" data-filter="all" aria-pressed="true">ดูทั้งหมด</button>
+        <button type="button" data-filter="train" aria-pressed="false">อบรมแก้ได้</button>
+        <button type="button" data-filter="system" aria-pressed="false">ต้องแก้ด้วยวิธีอื่น</button>
+      </div>
+      <div class="split">
+        <article class="split-col train">
+          <p class="card-label">แก้ด้วยการฝึกอบรม</p>
+          <h3>ความรู้ยังไม่พอ และยังไม่มีที่ฝึก</h3>
+          <ul class="cause-list">
+            <li><strong>ความรู้ใช้งานคลาวด์ต่ำ</strong><span>เฉลี่ย 58% จากเกณฑ์ 80% เพราะความรู้ไม่พอและไม่มีที่ฝึก แนวทางคืออบรมแบบลงมือทำ</span></li>
+            <li><strong>ส่งไฟล์ผิดโฟลเดอร์ 18 คน</strong><span>ยังไม่คุ้นขั้นตอน แนวทางคือฝึกปฏิบัติพร้อมแผนผังโฟลเดอร์</span></li>
+            <li><strong>เปิดเผยลิงก์ 4 ครั้ง</strong><span>ไม่ทราบผลของสิทธิ์การแชร์ แนวทางคืออบรมร่วมกับการจำกัดการแชร์ภายนอก</span></li>
+          </ul>
+        </article>
+        <article class="split-col system">
+          <p class="card-label">ต้องแก้ด้วยวิธีอื่น</p>
+          <h3>กระบวนการ สิทธิ์ และมาตรฐานงาน</h3>
+          <ul class="cause-list">
+            <li><strong>คำขอสิทธิ์ล่าช้า</strong><span>ใช้ 5 วันจากเป้า 2 วัน เพราะขั้นตอนอนุมัติ แนวทางคือปรับกระบวนการและตั้ง SLA 2 วัน</span></li>
+            <li><strong>บางหน่วยงานไม่มีสิทธิ์เข้าระบบทดลอง</strong><span>ติดที่ระบบสิทธิ์ ต้องเปิดสิทธิ์ระบบทดลองก่อนวันอบรม</span></li>
+            <li><strong>คู่มือหาได้ยาก</strong><span>ไม่มีศูนย์รวมเอกสาร ต้องรวมคู่มือและทำฉบับย่อ</span></li>
+            <li><strong>หัวหน้างานไม่มีรูปแบบรายงาน</strong><span>ยังไม่มีมาตรฐานงาน ต้องจัดทำแม่แบบรายงาน</span></li>
+          </ul>
+        </article>
+      </div>
+      <blockquote class="pull"><p>ถ้ารู้วิธีทำงานแล้ว แต่ไม่มีสิทธิ์ ระบบใช้ยาก หรือไม่มีคู่มือ การอบรมอย่างเดียวไม่ช่วย</p></blockquote>
+    </section>
+
+    <section class="page" id="priority" data-label="ลำดับ">
+      <div class="page-intro">
+        <p class="kicker">ส่วนที่ 5 · คะแนน 1–5</p>
+        <h2>จัดลำดับจากผลกระทบ × ความเร่งด่วน × จำนวนคน</h2>
+        <p>แต่ละแกนให้คะแนน 1 ถึง 5 แถบจะวิ่งตามคะแนนรวมเมื่อเปิดหน้านี้</p>
+      </div>
+      <ol class="rank-list">
+        <li class="rank-item is-top">
+          <div class="rank-main">
+            <p class="card-label">ลำดับ 1 · พนักงานปฏิบัติการ 60 คน</p>
+            <h3>ความรู้และทักษะใช้คลาวด์อย่างปลอดภัย</h3>
+            <div class="factors" aria-label="4 คูณ 5 คูณ 5">
+              <span><b class="num">4</b> ผลกระทบ</span>
+              <span><b class="num">5</b> ความเร่งด่วน</span>
+              <span><b class="num">5</b> ผู้ได้รับผลกระทบ</span>
+            </div>
+            <div class="score-bar" style="--score: 100" aria-hidden="true"><i></i></div>
+          </div>
+          <p class="rank-score"><span class="num" data-count="100">0</span><small>4 × 5 × 5</small></p>
+        </li>
+        <li class="rank-item">
+          <div class="rank-main">
+            <p class="card-label">ลำดับ 2 · ระบบสนับสนุน</p>
+            <h3>คำขอสิทธิ์ ระบบทดลอง และคู่มือ</h3>
+            <div class="factors" aria-label="4 คูณ 5 คูณ 4">
+              <span><b class="num">4</b> ผลกระทบ</span>
+              <span><b class="num">5</b> ความเร่งด่วน</span>
+              <span><b class="num">4</b> ผู้ได้รับผลกระทบ</span>
+            </div>
+            <div class="score-bar" style="--score: 80" aria-hidden="true"><i></i></div>
+          </div>
+          <p class="rank-score"><span class="num" data-count="80">0</span><small>4 × 5 × 4</small></p>
+        </li>
+        <li class="rank-item">
+          <div class="rank-main">
+            <p class="card-label">ลำดับ 3 · หัวหน้างาน 8 คน</p>
+            <h3>รูปแบบรายงานของหัวหน้างาน</h3>
+            <div class="factors" aria-label="3 คูณ 3 คูณ 2">
+              <span><b class="num">3</b> ผลกระทบ</span>
+              <span><b class="num">3</b> ความเร่งด่วน</span>
+              <span><b class="num">2</b> ผู้ได้รับผลกระทบ</span>
+            </div>
+            <div class="score-bar" style="--score: 18" aria-hidden="true"><i></i></div>
+          </div>
+          <p class="rank-score"><span class="num" data-count="18">0</span><small>3 × 3 × 2</small></p>
+        </li>
+      </ol>
+      <div class="why">
+        <p class="card-label">เหตุผลที่เริ่มที่ประเด็นแรก</p>
+        <p>กระทบคนมากที่สุด 60 คน ต้องพร้อมก่อนย้ายระบบใน 3 เดือน และเริ่มมีเหตุเสี่ยงข้อมูลแล้ว ประเด็นที่ 2 ต้องแก้ควบคู่ เพราะเป็นเงื่อนไขของการอบรม</p>
+      </div>
+    </section>
+
+    <section class="page" id="proposal" data-label="ข้อเสนอ">
+      <div class="page-intro">
+        <p class="kicker">ส่วนที่ 6 · ประเด็นที่ 1</p>
+        <h2>ข้อเสนอการฝึกอบรม</h2>
+        <p>ใช้งานคลาวด์อย่างปลอดภัย: จัดเก็บ ส่งไฟล์ และแชร์ลิงก์ สำหรับพนักงานฝ่ายปฏิบัติการ 60 คน</p>
+      </div>
+      <div class="cohort-bar">
+        <div class="cohorts" role="tablist" aria-label="เลือกรุ่นอบรม">
+          <button type="button" data-cohort="1" aria-selected="true">รุ่น 1</button>
+          <button type="button" data-cohort="2" aria-selected="false">รุ่น 2</button>
+          <button type="button" data-cohort="3" aria-selected="false">รุ่น 3</button>
+          <button type="button" data-cohort="4" aria-selected="false">รุ่น 4</button>
+        </div>
+        <p class="cohort-readout">รุ่น <b data-cohort-label>1</b> จาก 4 · รุ่นละ 15 คน · รุ่นละ 3 ชั่วโมง</p>
+        <div class="seats" data-seats aria-hidden="true"></div>
+      </div>
+      <div class="proposal-grid">
+        <section>
+          <h3>สมรรถนะที่พัฒนา</h3>
+          <ul>
+            <li>ความรู้ระบบคลาวด์</li>
+            <li>ทักษะส่งไฟล์ถูกโฟลเดอร์</li>
+            <li>การตั้งสิทธิ์แชร์ลิงก์</li>
+          </ul>
+        </section>
+        <section>
+          <h3>เมื่อจบ ผู้เรียนสามารถ</h3>
+          <ul>
+            <li>ส่งไฟล์ถูกโฟลเดอร์ในการทดสอบปฏิบัติ</li>
+            <li>ตั้งสิทธิ์แชร์ลิงก์ได้อย่างถูกต้อง</li>
+            <li>ทำแบบทดสอบผ่านตามเกณฑ์ 80%</li>
+          </ul>
+        </section>
+        <section>
+          <h3>วิธีและระยะเวลา</h3>
+          <ul>
+            <li>สาธิตและลงมือทำในระบบทดลอง</li>
+            <li>กรณีศึกษาเหตุเปิดเผยลิงก์ 4 ครั้ง</li>
+            <li>รุ่นละ 3 ชั่วโมง จัด 4 รุ่น</li>
+          </ul>
+        </section>
+        <section>
+          <h3>ทรัพยากรที่ต้องใช้</h3>
+          <ul>
+            <li>ระบบทดลองพร้อมสิทธิ์ผู้ใช้</li>
+            <li>คู่มือฉบับย่อและแบบทดสอบ</li>
+            <li>ห้องคอมพิวเตอร์และวิทยากรไอที</li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <section class="page" id="evaluation" data-label="ประเมินผล">
+      <div class="page-intro">
+        <p class="kicker">ส่วนที่ 6–7 · การประเมินผล</p>
+        <h2>จะรู้ได้อย่างไรว่าการอบรมได้ผล</h2>
+        <p>คลิกแต่ละขั้น เส้นเวลาจะเลื่อนตาม ตั้งแต่ทันทีหลังอบรมจนถึงวันปิดโครงการ</p>
+      </div>
+      <div class="eval-rail" aria-hidden="true"><i></i></div>
+      <div class="eval-list">
+        <button class="eval-card is-on" type="button" data-step="0" aria-pressed="true">
+          <span class="eval-no num">1</span>
+          <h3>ความพึงพอใจ</h3>
+          <p class="when">ทันทีหลังอบรม</p>
+          <p>แบบประเมินหลังอบรม วัดความพึงพอใจและความเข้าใจเบื้องต้น</p>
+        </button>
+        <button class="eval-card" type="button" data-step="1" aria-pressed="false">
+          <span class="eval-no num">2</span>
+          <h3>การเรียนรู้</h3>
+          <p class="when">ทันทีหลังอบรม</p>
+          <p>แบบทดสอบก่อน–หลัง เกณฑ์ผ่าน ≥ 80% พร้อมทดสอบปฏิบัติ</p>
+        </button>
+        <button class="eval-card" type="button" data-step="2" aria-pressed="false">
+          <span class="eval-no num">3</span>
+          <h3>พฤติกรรม</h3>
+          <p class="when">ติดตาม 30 วัน</p>
+          <p>จำนวนคนส่งไฟล์ผิดลดลงจาก 18 คน และการตั้งสิทธิ์แชร์ถูกต้อง</p>
+        </button>
+        <button class="eval-card" type="button" data-step="3" aria-pressed="false">
+          <span class="eval-no num">4</span>
+          <h3>ผลลัพธ์องค์กร</h3>
+          <p class="when">สิ้นโครงการ</p>
+          <p>ไม่มีเหตุเปิดเผยลิงก์ซ้ำ เป้า 0 ครั้ง และย้ายระบบเสร็จใน 3 เดือน</p>
+        </button>
+      </div>
+      <p class="eval-note">ตรวจสอบเพิ่มด้วยข้อมูลจากระบบและรายงานเหตุการณ์ เปรียบเทียบก่อนและหลังอบรม</p>
+    </section>
+
+    <section class="page page-dark" id="summary" data-label="สรุป">
+      <div class="page-intro">
+        <p class="kicker light">ส่วนที่ 7 · สรุป</p>
+        <h2>อบรมให้ตรงจุด และแก้ระบบควบคู่กัน</h2>
+      </div>
+      <div class="close-grid">
+        <article>
+          <p class="card-label">อบรมเรื่องใด สำหรับใคร</p>
+          <h3>ใช้งานคลาวด์อย่างปลอดภัย</h3>
+          <p>จัดเก็บ ส่งไฟล์ และแชร์ลิงก์ สำหรับพนักงานปฏิบัติการ 60 คน</p>
+        </article>
+        <article>
+          <p class="card-label">หลักฐานสนับสนุน</p>
+          <h3>คะแนนความสำคัญสูงสุด <span class="num" data-count="100">0</span></h3>
+          <p>คะแนนเฉลี่ย 58% จากเกณฑ์ 80% · 18 คนส่งไฟล์ผิด · เปิดเผยลิงก์ 4 ครั้ง</p>
+        </article>
+        <article>
+          <p class="card-label">ปัญหาที่ต้องแก้ควบคู่</p>
+          <h3>ระบบสนับสนุนต้องมาก่อน</h3>
+          <p>คำขอสิทธิ์ล่าช้า 5 วัน สิทธิ์ระบบทดลอง คู่มือหาได้ยาก และรูปแบบรายงานของหัวหน้างาน</p>
+        </article>
+        <article>
+          <p class="card-label">จะรู้ได้อย่างไรว่าได้ผล</p>
+          <h3>ผ่านทั้งข้อสอบและการทำงานจริง</h3>
+          <p>คะแนนหลังอบรม ≥ 80% ทดสอบปฏิบัติผ่าน ส่งไฟล์ผิดลดลง และไม่มีเหตุเปิดเผยลิงก์ซ้ำ</p>
+        </article>
+      </div>
+      <div class="summary-team">
+        <p class="card-label">กลุ่มรัฐบาล · รายวิชาการพัฒนาบุคลากรและการฝึกอบรมด้านเทคโนโลยี</p>
+        <ul>
+          <li>นางสาวพุทธชาติ เกษแก้ว</li>
+          <li>นางสาวเสาวรส ศรีแก้ว</li>
+          <li>นางสาวปาลิตา พิมพ์จำปา</li>
+          <li>นายจักรพันธ์ ชินโสภา</li>
+          <li>นายพลพล กำมะถัน</li>
+          <li>นางสาวสุธิมา สีอ่อน</li>
+          <li>นางสาวกิตติพร อดทน</li>
+          <li>นางสาวชุติกานต์ หาญกุดเลาะ</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pager" id="site-footer">
+    <button type="button" id="prev" class="nav-arrow" aria-label="ก่อนหน้า"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <div class="pager-mid">
+      <div class="dots" id="dots" role="tablist" aria-label="เลือกหน้า"></div>
+      <p id="page-label" aria-live="polite">1 / 10</p>
+    </div>
+    <button type="button" id="next" class="nav-arrow" aria-label="ถัดไป"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
