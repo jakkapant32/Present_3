@@ -54,7 +54,7 @@ h1, h2, h3 { line-height: 1.25; font-weight: 600; }
   display: flex;
   align-items: center;
   gap: 0.8rem;
-  padding: 0.55rem 3vw;
+  padding: 0.55rem max(3vw, env(safe-area-inset-right)) 0.55rem max(3vw, env(safe-area-inset-left));
 }
 .site-header { top: 0; min-height: var(--header); padding-right: 13rem; color: var(--ink); background: var(--paper); border-bottom: 1px solid var(--line); transition: transform .35s ease; }
 .pager { bottom: 0; min-height: var(--pager); background: var(--paper); border-top: 1px solid var(--line); }
@@ -152,6 +152,7 @@ body.on-dark .nav-links a:hover, body.on-dark .nav-links a.is-active { backgroun
 .page.is-playing .team-row li:nth-child(6), .page.is-playing .summary-team li:nth-child(6) { animation-delay: .2s; }
 .page.is-playing .team-row li:nth-child(7), .page.is-playing .summary-team li:nth-child(7) { animation-delay: .24s; }
 .page.is-playing .team-row li:nth-child(8), .page.is-playing .summary-team li:nth-child(8) { animation-delay: .28s; }
+.page.is-playing .team-row li:nth-child(9), .page.is-playing .summary-team li:nth-child(9) { animation-delay: .32s; }
 
 .page-intro { max-width: 70rem; margin-bottom: 1rem; }
 .page-intro h2 { font-size: clamp(2.05rem, 3.3vw, 3.15rem); margin-bottom: 0.4rem; }
@@ -524,17 +525,23 @@ body.is-folded .page { padding-bottom: 4.8rem; }
   .meter-fill.run, .day-track i.run, .score-bar i.run { transition: none; }
 }
 
-@media (max-width: 980px) {
-  .nav-toggle { display: inline-flex; }
+@media (max-width: 1240px) {
+  :root { --header: 4rem; --pager: 4.5rem; }
+  .site-header { padding-right: max(0.8rem, env(safe-area-inset-right)); }
+  .nav-toggle { display: inline-flex; position: relative; z-index: 46; }
   .nav-links {
     display: none; position: fixed; inset: var(--header) 0 var(--pager) 0; margin: 0;
     padding: 0.6rem 1rem 1rem; flex-direction: column; background: var(--paper); color: var(--ink); overflow: auto;
   }
   .nav-links.is-open { display: flex; }
-  .nav-links a { font-size: 1.12rem; padding: 0.7rem 0.4rem; }
+  .nav-links a { font-size: 1.12rem; padding: 0.75rem 0.4rem; }
   body.nav-open { overflow: hidden; }
-  .cover-grid, .stat-switch, .method-list, .level-grid, .split, .proposal-grid, .eval-list, .close-grid, .rank-item { display: block; }
-  .level { width: 100%; margin-bottom: 0.7rem; }
+  .page { padding: 1rem 1.1rem 1.1rem; }
+  .cover-grid, .method-list, .level-grid, .split, .proposal-grid, .eval-list, .close-grid {
+    display: grid; grid-template-columns: 1fr; gap: 0.75rem;
+  }
+  .stat-switch { grid-template-columns: 1fr 1fr; }
+  .level { width: 100%; }
   .rank-item { display: block; }
   .rank-score { text-align: left; margin-top: 0.4rem; }
   .matrix-head { display: none; }
@@ -542,15 +549,40 @@ body.is-folded .page { padding-bottom: 4.8rem; }
   .matrix-row span[data-label]::before {
     content: attr(data-label); display: block; margin-top: 0.3rem; color: var(--muted); font-size: 0.75rem; font-weight: 600;
   }
-  .incident-row { grid-template-columns: 1fr 1fr; }
-  .page-cover h1 { font-size: clamp(2.4rem, 9vw, 3.6rem); }
-  .zoomable.is-expanded { font-size: 1.15rem; padding: 1rem; }
-  .zoomable.is-expanded.has-art { padding-right: 1rem; padding-bottom: 13rem; }
-  .zoom-art { top: auto; right: 0.8rem; left: 0.8rem; bottom: 0.8rem; width: auto; height: 11rem; }
-  .ring-card { justify-self: start; }
-  .pager > button { min-width: 0; padding-inline: 0.7rem; }
-  .float-actions { right: 5.4rem; }
+  .matrix-row.is-expanded { grid-template-columns: 1fr; grid-template-rows: auto; }
+  .page-cover h1 { font-size: clamp(2.3rem, 8vw, 3.4rem); }
+  .ring { width: clamp(11rem, 42vw, 16rem); height: clamp(11rem, 42vw, 16rem); }
+  .zoomable.is-expanded { font-size: 1.2rem; padding: 1rem; }
+  .zoomable.is-expanded.has-art { padding-right: 1rem; padding-bottom: 12.5rem; }
+  .zoom-art { top: auto; right: 0.8rem; left: 0.8rem; bottom: 0.8rem; width: auto; height: 10.5rem; }
+  .ring-card { justify-self: stretch; width: 100%; }
+  .float-actions { right: max(4.8rem, calc(env(safe-area-inset-right) + 4.6rem)); }
   body.is-folded #chrome-toggle { right: auto; }
+  .pager { gap: 0.45rem; }
+  .dots { flex-wrap: wrap; justify-content: center; max-width: 12rem; }
+  #page-label { font-size: 0.85rem; text-align: center; }
+  .day-row { grid-template-columns: 4.4rem 1fr auto; }
+}
+
+@media (max-width: 700px) {
+  :root { --header: 3.55rem; --pager: 4.3rem; }
+  body { font-size: 1rem; }
+  .brand span:last-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .float-btn { font-size: 0.82rem; padding: 0.28rem 0.55rem; }
+  .float-actions { top: max(0.45rem, env(safe-area-inset-top)); gap: 0.25rem; }
+  .page { padding: 0.85rem 0.9rem 1rem; }
+  .page-cover h1 { font-size: clamp(1.9rem, 9vw, 2.5rem); }
+  .lede, .hero-meta dd { font-size: 1.05rem; }
+  .ring { width: 10.5rem; height: 10.5rem; }
+  .ring strong { font-size: 3rem; }
+  .team-row li, .summary-team li { font-size: 0.92rem; padding: 0.32rem 0.7rem; }
+  .stat-btn strong { font-size: 2rem; }
+  .incident-row { grid-template-columns: 1fr 1fr; }
+  .pips { grid-template-columns: repeat(10, 1fr); gap: 0.22rem; }
+  .pager { padding-bottom: max(0.45rem, env(safe-area-inset-bottom)); }
+  body.is-folded .pager > button.nav-arrow,
+  body.is-folded #chrome-toggle { bottom: max(0.7rem, env(safe-area-inset-bottom)); }
+  body.is-folded .page { padding-bottom: 4.4rem; }
 }
 
 html:not(.js) body { overflow: auto; height: auto; }
